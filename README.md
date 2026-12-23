@@ -26,9 +26,6 @@ sbpipe_project/
 └── README.md
 ```
 
-Các file sinh ra khi biên dịch, ví dụ `sbpipe.ko`, `*.o`,
-`Module.symvers` và `modules.order`, không bắt buộc phải đưa vào Git
-repository.
 
 ## 3. Yêu cầu
 
