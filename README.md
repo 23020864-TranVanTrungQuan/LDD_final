@@ -185,17 +185,4 @@ Bộ test kiểm tra các nhóm chức năng chính:
 
 Kết quả chi tiết được in ra terminal và được script lưu thành file log.
 
-## 10. Lưu ý khi nộp bài
 
-Repository cần chứa tối thiểu:
-
--   `sbpipe.c`: mã nguồn driver.
--   `Makefile`: hướng dẫn biên dịch kernel module.
--   `tests/test_sbpipe.c`: mã nguồn bộ kiểm thử.
--   `tests/run_tests.sh`: script chạy kiểm thử.
--   `README.md`: hướng dẫn biên dịch, nạp, chạy test và gỡ driver.
-
-Khi nộp bài, đính kèm đường dẫn Git repository. Báo cáo PDF cần trình
-bày kết quả thực nghiệm và log kiểm thử theo yêu cầu đề bài. Không đưa
-các file nhị phân hoặc file build tạm vào Git nếu giảng viên không yêu
-cầu.
